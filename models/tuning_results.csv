@@ -1,0 +1,18 @@
+model,params,CV_MAE,CV_MAE_std
+DecisionTree,"{""max_depth"": 2, ""min_samples_leaf"": 14, ""min_samples_split"": 16}",613.687876030161,50.532870730062285
+DecisionTree,"{""max_depth"": 3, ""min_samples_leaf"": 14, ""min_samples_split"": 16}",615.5853000819253,32.46008422184427
+DecisionTree,"{""max_depth"": 3, ""min_samples_leaf"": 8, ""min_samples_split"": 16}",616.609054959696,30.431222972914256
+DecisionTree,"{""max_depth"": 2, ""min_samples_leaf"": 8, ""min_samples_split"": 16}",617.9707433058592,49.54388735681502
+DecisionTree,"{""max_depth"": 4, ""min_samples_leaf"": 14, ""min_samples_split"": 16}",625.4203575048865,44.758513831448205
+DecisionTree,"{""max_depth"": 4, ""min_samples_leaf"": 8, ""min_samples_split"": 16}",642.5239140725254,53.345914970829675
+GradientBoosting,"{""learning_rate"": 0.06, ""max_depth"": 2, ""min_samples_leaf"": 10, ""n_estimators"": 40}",608.7328623302204,31.904970213926372
+GradientBoosting,"{""learning_rate"": 0.06, ""max_depth"": 2, ""min_samples_leaf"": 10, ""n_estimators"": 70}",609.0880964484345,30.56436030875749
+GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 1, ""min_samples_leaf"": 10, ""n_estimators"": 70}",625.6182034572624,39.84816299748535
+GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 1, ""min_samples_leaf"": 10, ""n_estimators"": 40}",654.5577488403492,41.991215983675545
+LinearRegression,"{""alpha"": 10.0}",656.7503223131064,28.303882587111083
+LinearRegression,"{""alpha"": 1.0}",725.0153691136094,81.65262632402923
+LinearRegression,"{""alpha"": 0.1}",829.4143466087384,21.952992247099075
+RandomForest,"{""max_depth"": 3, ""max_features"": 0.7, ""min_samples_leaf"": 8, ""n_estimators"": 50}",603.7656719852148,25.62073193620462
+RandomForest,"{""max_depth"": 5, ""max_features"": 0.7, ""min_samples_leaf"": 8, ""n_estimators"": 50}",605.4689360915669,30.124185626685374
+RandomForest,"{""max_depth"": 5, ""max_features"": ""sqrt"", ""min_samples_leaf"": 8, ""n_estimators"": 50}",704.0377099898172,37.70908010614852
+RandomForest,"{""max_depth"": 3, ""max_features"": ""sqrt"", ""min_samples_leaf"": 8, ""n_estimators"": 50}",726.2096145558417,48.98490345215977

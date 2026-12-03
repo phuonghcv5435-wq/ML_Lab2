@@ -1,0 +1,27 @@
+{
+  "best_model": "RandomForest",
+  "selection_basis": "lowest time-series cross-validation MAE",
+  "best_parameters": {
+    "n_estimators": 50,
+    "max_depth": 3,
+    "min_samples_leaf": 8,
+    "max_features": 0.7
+  },
+  "best_model_test_metrics": {
+    "model": "RandomForest",
+    "MAE": 648.9309743715844,
+    "MSE": 632551.3012915575,
+    "RMSE": 795.3309382210385,
+    "R2": 0.30440664579981846,
+    "CV_MAE": 603.7656719852148
+  },
+  "models_compared": [
+    "LinearRegression",
+    "DecisionTree",
+    "RandomForest",
+    "GradientBoosting",
+    "DummyMean"
+  ],
+  "implementation": "custom NumPy/Pandas classes; no scikit-learn estimators or utilities",
+  "baseline_improved_on_test_mae": true
+}
