@@ -315,8 +315,7 @@ Dự án đang cố định phiên bản thư viện trong `requirements.txt`; r
 ### 6.1. Clone project
 
 ```bash
-git clone https://github.com/phuonghcv5435-wq/ML_Lab2.git
-cd ML_Lab2
+https://github.com/phuonghcv5435-wq/ML_Lab2.git
 ```
 
 ### 6.2. Create virtual environment
